@@ -1,0 +1,14 @@
+as_of: 2026-08-18
+bank: Qatar National Bank
+product: LIFE Visa Platinum Retail
+currency: QAR
+last4: "1269"
+limit_qar: 20000.00
+available_qar: 173.52
+outstanding_qar: 19248.40
+minimum_due_qar: 0.00
+due_date: 2026-08-16
+source: QNB app card summary
+notes:
+  - Due date is 16 Aug 2026; snapshot taken 18 Aug 2026.
+  - Do not store PAN, expiry, or CVV in this file.

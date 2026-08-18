@@ -1,0 +1,46 @@
+year: 2026
+month: 9
+name: September 2026
+status: planned
+fx:
+  qar_inr: 26.46
+  as_of: 2026-08-26
+income:
+  budgeted_salary_qar: 13790.00
+  actual_net_pay_qar: null
+expenses_qar:
+  rent_wifi: 1800.00
+  food: 2500.00
+  recharge: 180.00
+  transfer_to_india: 2480.86
+  car_parking: 100.00
+  loan: 4200.00
+  credit_card_petrol: 1000.00
+  gym: 0.00
+  ai: 365.00
+expense_status:
+  rent_wifi: pending
+  food: pending
+  recharge: pending
+  transfer_to_india: pending
+  car_parking: pending
+  loan: pending
+  credit_card_petrol: pending
+  ai: pending
+india_transfer:
+  status: pending
+  sip_inr: 20000.00
+  sip_qar: 755.86
+  gold_loan_inr: 44982.00
+  gold_loan_qar: 1700.00
+  extra_charge_qar: 25.00
+  total_inr: 64982.00
+  total_qar: 2480.86
+totals:
+  salary_month_exp_qar: 12625.86
+  salary_month_exp_inr: 293172.42
+  after_expense_qar: 1164.14
+notes:
+  - No car service / insurance / istimara on this month's sheet.
+  - Food back to 2,500. Gold-loan India send returns (1,700 QAR).
+  - 1,164.14 QAR planned surplus vs budget salary — first obvious place to attack the Visa balance if the month actually lands this way.

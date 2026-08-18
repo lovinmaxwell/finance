@@ -1,0 +1,60 @@
+year: 2026
+month: 8
+name: August 2026
+status: in-progress
+fx:
+  qar_inr: 26.46
+  as_of: 2026-08-26
+income:
+  budgeted_salary_qar: 13790.00
+  actual_net_pay_qar: null
+expenses_qar:
+  rent_wifi: 1800.00
+  food: 2000.00
+  recharge: 180.00
+  transfer_to_india: 780.86
+  car_parking: 100.00
+  loan: 4200.00
+  car_service: 1000.00
+  car_insurance: 2000.00
+  car_istimara: 500.00
+  credit_card_petrol: 1000.00
+  gym: 0.00
+  ai: 365.00
+expense_status:
+  rent_wifi: pending
+  food: pending
+  recharge: pending
+  transfer_to_india: pending
+  car_parking: pending
+  loan: pending
+  car_service: planned
+  car_insurance: planned
+  car_istimara: check-with-raghav
+  credit_card_petrol: pending
+  ai: pending
+india_transfer:
+  status: pending
+  sip_inr: 20000.00
+  sip_qar: 755.86
+  gold_loan_inr: 0.00
+  gold_loan_qar: 0.00
+  other_inr: 9000.00
+  extra_charge_qar: 25.00
+  total_inr: 29000.00
+  total_qar: 780.86
+totals:
+  salary_month_exp_qar: 13925.86
+  salary_month_exp_inr: 323358.42
+  after_expense_qar: -135.86
+visa:
+  outstanding_qar: 19248.40
+  available_qar: 173.52
+  limit_qar: 20000.00
+  minimum_due_qar: 0.00
+  due_date: 2026-08-16
+  as_of: 2026-08-18
+notes:
+  - Tracker is 135.86 QAR negative vs 13,790 salary because of car service, insurance, and istimara.
+  - India total INR 29,000 does not match 780.86 QAR (that QAR only covers SIP 20,000 + 25 fee). Confirm the ₹9,000 before sending.
+  - Visa due 16 Aug 2026; snapshot on 18 Aug still shows 19,248.40 outstanding.

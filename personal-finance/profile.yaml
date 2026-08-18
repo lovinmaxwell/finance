@@ -1,0 +1,62 @@
+person:
+  name: Lovin J Maxwell
+  location: Doha, Qatar
+  employer: ASTAD (HMC secondment)
+  role: PMWeb Developer
+  hire_date: 2024-12-01
+base_currency: QAR
+reporting_currency: INR
+snapshot_date: 2026-08-18
+income:
+  budgeted_salary_qar: 13790.00
+  last_actual_net_pay_qar: 14190.83
+  last_actual_net_pay_month: 2026-07
+  last_actual_breakdown:
+    basic: 7000.00
+    living_allowance: 7000.00
+    annual_ticket_allowance: 190.83
+fx:
+  qar_inr: 26.46
+  as_of: 2026-08-26
+  source: LK expense tracker
+accounts:
+  - name: QNB current
+    currency: QAR
+    last4: "0001"
+    balance_qar: 3508.40
+    as_of: 2026-07-31
+  - name: QNB Life Visa Platinum Retail
+    currency: QAR
+    last4: "1269"
+    limit_qar: 20000.00
+    available_qar: 173.52
+    outstanding_qar: 19248.40
+    minimum_due_qar: 0.00
+    due_date: 2026-08-16
+    as_of: 2026-08-18
+debts:
+  - name: Qatar personal loan
+    currency: QAR
+    emi_qar: 4158.00
+    budget_line_qar: 4200.00
+    outstanding_qar: 87775.29
+    outstanding_as_of: 2026-07-26
+    skip_months: [2, 3, 4]
+    estimated_end: 2028-11
+  - name: India gold loan
+    currency: INR
+    original_principal_inr: 730000.00
+    paid_inr: 726477.00
+    remaining_inr: 3523.00
+    as_of: 2026-07
+  - name: QNB Visa
+    currency: QAR
+    outstanding_qar: 19248.40
+    as_of: 2026-08-18
+india:
+  monthly_sip_inr: 20000.00
+  monthly_sip_qar: 755.86
+alerts:
+  - Credit card is at 96% of limit with 173.52 QAR available.
+  - August tracker is 135.86 QAR negative vs budget salary.
+  - August India sheet shows ₹29,000 total but only 780.86 QAR funded (SIP + fee).

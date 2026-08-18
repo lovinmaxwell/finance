@@ -1,0 +1,18 @@
+# Masked account list. Full numbers stay in local PDFs only.
+
+- id: qnb-current
+  bank: Qatar National Bank
+  product: Current account
+  currency: QAR
+  last4: "0001"
+  use: Salary in, rent, EMI, cash, India send
+
+- id: qnb-visa
+  bank: Qatar National Bank
+  product: LIFE Visa Platinum Retail
+  currency: QAR
+  last4: "1269"
+  limit_qar: 20000.00
+  use: Daily spend
+
+# Do not add IBANs, full PANs, CVV, or other people's accounts here.

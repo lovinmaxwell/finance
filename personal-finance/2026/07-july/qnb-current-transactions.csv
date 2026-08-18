@@ -1,0 +1,51 @@
+date,description,debit_qar,credit_qar,balance_qar,category
+2026-07-01,Opening balance,,,7577.62,balance
+2026-07-01,Loan life insurance,32.31,,7545.31,loan-insurance
+2026-07-01,HOT N COOL,20.00,,7525.31,food
+2026-07-01,Rent payment,1700.00,,5825.31,rent
+2026-07-01,Transfer fee,0.50,,5824.81,fees
+2026-07-01,Car parking transfer,100.00,,5724.81,parking
+2026-07-01,Credit card payment,1000.00,,4724.81,credit-card
+2026-07-01,ATM cash Commercial Bank,500.00,,4224.81,cash
+2026-07-03,Ooredoo,180.00,,4044.81,recharge
+2026-07-03,Ooredoo,10.00,,4034.81,recharge
+2026-07-03,Ooredoo,10.00,,4024.81,recharge
+2026-07-05,Panoor Restaurant,62.00,,3962.81,food
+2026-07-05,Bharath Restaurant Wakra,20.00,,3942.81,food
+2026-07-05,ATM cash Lulu Mashaf,1000.00,,2942.81,cash
+2026-07-05,Credit card payment,400.00,,2542.81,credit-card
+2026-07-05,MAX Retail,29.65,,2513.16,shopping
+2026-07-05,City Center mall parking,6.00,,2507.16,parking
+2026-07-06,Cafe de Classico,57.00,,2450.16,food
+2026-07-06,Silin Petrol,66.00,,2384.16,petrol
+2026-07-10,Centrepoint,59.00,,2325.16,shopping
+2026-07-10,Centrepoint,15.00,,2310.16,shopping
+2026-07-10,Megamart,4.25,,2305.91,groceries
+2026-07-12,Woqod Wakra South,63.00,,2242.91,petrol
+2026-07-12,Aalishan,120.00,,2122.91,food
+2026-07-12,Mark and Save,6.00,,2116.91,groceries
+2026-07-12,Mark and Save,113.00,,2003.91,groceries
+2026-07-12,Grand Express,351.80,,1652.11,groceries
+2026-07-12,Bharath Restaurant Wakra,35.00,,1617.11,food
+2026-07-12,Soghaat Sweets,13.00,,1604.11,food
+2026-07-14,ATM cash Ezdan Mall Wakra,1500.00,,104.11,cash
+2026-07-21,Transfer fee,0.50,,103.61,fees
+2026-07-21,New Expert Marketing Services,75.00,,28.61,other
+2026-07-23,Salary JUL-2026,,14190.83,14219.44,salary
+2026-07-24,India transfer via Ooredoo Financial,3628.00,,10591.44,india-transfer
+2026-07-24,Erodu Amman Mess,172.00,,10419.44,food
+2026-07-26,Silin Petrol,65.00,,10354.44,petrol
+2026-07-26,Zaitoon Go,95.00,,10259.44,food
+2026-07-26,Bikanervala,15.00,,10244.44,food
+2026-07-26,Bharath Restaurant Wakra,12.00,,10232.44,food
+2026-07-26,Soghaat Sweets,28.00,,10204.44,food
+2026-07-26,ATM cash Lulu Mashaf,2000.00,,8204.44,cash
+2026-07-26,ATM cash Lulu Mashaf,100.00,,8104.44,cash
+2026-07-26,Lulu Hypermarket,333.97,,7770.47,groceries
+2026-07-27,Uber,29.24,,7741.23,transport
+2026-07-29,Uber,17.95,,7723.28,transport
+2026-07-29,Uber,17.93,,7705.35,transport
+2026-07-30,Uber,28.95,,7676.40,transport
+2026-07-31,Ooredoo,10.00,,7666.40,recharge
+2026-07-31,Personal loan auto principal,4158.00,,3508.40,loan
+2026-07-31,Closing balance,,,3508.40,balance

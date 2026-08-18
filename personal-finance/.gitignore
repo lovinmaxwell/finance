@@ -1,0 +1,13 @@
+# Raw bank statements, payslips, loan PDFs, and card screenshots.
+# Keep them in each month's source/ folder locally.
+# Do not commit them while https://github.com/lovinmaxwell/finance is public.
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.heic
+*.xlsx
+*.xls
+*.xlsm
+*.numbers

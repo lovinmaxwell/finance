@@ -1,0 +1,59 @@
+year: 2026
+month: 7
+name: July 2026
+status: closed
+fx:
+  qar_inr: 26.46
+  as_of: 2026-07-26
+income:
+  budgeted_salary_qar: 13790.00
+  actual_net_pay_qar: 14190.83
+  payslip_payment_date: 2026-07-25
+  salary_credited: 2026-07-23
+expenses_qar:
+  rent_wifi: 1800.00
+  food: 2500.00
+  recharge: 180.00
+  transfer_to_india: 3628.59
+  car_parking: 100.00
+  loan: 4200.00
+  credit_card_petrol: 1000.00
+  gym: 0.00
+  ai: 365.00
+expense_status:
+  rent_wifi: sent
+  food: sent
+  recharge: pending
+  transfer_to_india: sent
+  car_parking: sent
+  loan: sent
+  credit_card_petrol: sent
+  ai: sent
+india_transfer:
+  status: sent
+  sip_inr: 20000.00
+  sip_qar: 755.86
+  gold_loan_inr: 44982.00
+  gold_loan_qar: 1700.00
+  term_insurance_inr: 30369.00
+  term_insurance_qar: 1147.73
+  extra_charge_qar: 25.00
+  total_inr: 95351.00
+  total_qar: 3628.59
+  bank_debit_qar: 3628.00
+  bank_debit_on: 2026-07-24
+  bank_merchant: Ooredoo Financial Services
+totals:
+  salary_month_exp_qar: 13773.59
+  salary_month_exp_inr: 319822.77
+  after_expense_qar: 16.41
+current_account:
+  opening_qar: 7577.62
+  closing_qar: 3508.40
+  total_debit_qar: 18260.05
+  total_credit_qar: 14190.83
+  as_of: 2026-07-31
+notes:
+  - Tracker salary 13,790 vs payslip net 14,190.83 (ticket allowance 190.83 plus a 210 QAR planning gap).
+  - Recharge marked pending on the sheet; QNB already shows 180 QAR Ooredoo on 3 Jul plus 30 QAR extra Ooredoo.
+  - Loan auto debit was 4,158 principal + 32.31 life insurance.

@@ -1,0 +1,35 @@
+year: 2026
+month: 11
+name: November 2026
+status: planned # planned | in-progress | closed
+fx:
+  qar_inr: 26.46
+  as_of: YYYY-MM-DD
+income:
+  budgeted_salary_qar: 13790.00
+  actual_net_pay_qar: null
+expenses_qar:
+  rent_wifi: 1800.00
+  food: 2000.00
+  recharge: 180.00
+  transfer_to_india: 0.00
+  car_parking: 100.00
+  loan: 4200.00
+  car_service: 0.00
+  car_insurance: 0.00
+  car_istimara: 0.00
+  credit_card_petrol: 1000.00
+  gym: 0.00
+  ai: 365.00
+india_transfer:
+  status: pending # pending | sent
+  sip_inr: 20000.00
+  gold_loan_inr: 0.00
+  other_inr: 0.00
+  extra_charge_qar: 25.00
+  total_inr: 20000.00
+  total_qar: 0.00
+totals:
+  salary_month_exp_qar: 0.00
+  after_expense_qar: 0.00
+notes: []
